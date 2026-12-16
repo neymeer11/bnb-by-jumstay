@@ -16,3 +16,369 @@
 
 /* Salak Tinggi station feature */
 .erl-highlight{max-width:1120px;margin:0 auto 24px;background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:minmax(240px,.9fr) 1.1fr;overflow:hidden}.erl-photo{min-height:270px;background:#dfe5dc}.erl-photo img{display:block;width:100%;height:100%;min-height:270px;object-fit:cover}.erl-copy{padding:27px;display:flex;flex-direction:column;align-items:flex-start}.erl-copy h3{font:500 clamp(25px,3vw,34px)/1.1 "Playfair Display";color:var(--green);margin:0 0 12px}.erl-copy>p:not(.destination-kicker){font-size:12px;line-height:1.8;color:var(--muted);margin:0 0 18px}.erl-copy .route-options{margin-bottom:15px}.erl-copy .route-link{width:100%}.station-timetable{font-size:11px;color:var(--green);margin-top:12px;text-decoration:underline;text-underline-offset:3px}@media(max-width:700px){.erl-highlight{grid-template-columns:1fr}.erl-photo,.erl-photo img{min-height:210px;height:210px}.erl-copy{padding:22px}}
+/* ==========================================
+   JUMSTAY — DIRECT BOOKING
+   ========================================== */
+
+#book {
+  scroll-margin-top: 115px;
+}
+
+#book .direct-booking-card,
+#book .direct-booking-card * {
+  box-sizing: border-box;
+}
+
+#book .direct-booking-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  align-items: center;
+  gap: clamp(40px, 6vw, 110px);
+
+  background: #f5efe5;
+  border: 1px solid #e5d9c8;
+  border-radius: 22px;
+
+  padding: clamp(40px, 5vw, 85px);
+  margin: 55px 0 75px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* DIRECT BOOKING LABEL */
+
+#book .direct-booking-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+
+  color: #94632d;
+  margin-bottom: 25px;
+}
+
+#book .direct-booking-label span {
+  font-size: 22px;
+  line-height: 1;
+  color: #b77d36;
+}
+
+/* DIRECT BOOKING HEADING */
+
+#book .direct-booking-content h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(38px, 3.6vw, 65px);
+  font-weight: 400;
+  letter-spacing: -1.8px;
+  line-height: 1.15;
+
+  color: #103d32;
+  margin: 0 0 22px;
+}
+
+/* DESCRIPTION */
+
+#book .direct-booking-description {
+  max-width: 590px;
+
+  font-size: clamp(16px, 1.15vw, 19px);
+  font-weight: 400;
+  line-height: 1.8;
+
+  color: #565b55;
+  margin: 0 0 35px;
+}
+
+/* BUTTONS */
+
+#book .direct-booking-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+#book .direct-booking-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+
+  min-height: 60px;
+  padding: 18px 30px;
+
+  background: #103d32;
+  color: #fffcf8;
+
+  border: 1px solid #103d32;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+#book .direct-booking-btn span {
+  font-size: 21px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+#book .direct-booking-btn:hover {
+  background: #205747;
+  transform: translateY(-3px);
+}
+
+/* MESSAGE LINK */
+
+#book .direct-message-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 8px 0;
+
+  color: #103d32;
+  border-bottom: 1px solid #103d32;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+#book .direct-message-btn span {
+  font-size: 19px;
+  font-weight: 400;
+}
+
+#book .direct-message-btn:hover {
+  color: #94632d;
+  border-color: #94632d;
+}
+
+/* QR CODE AREA */
+
+#book .direct-booking-qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+#book .direct-qr-frame {
+  display: block;
+
+  width: 100%;
+  max-width: 240px;
+  padding: 22px;
+
+  background: #ffffff;
+  border: 1px solid #e7ded1;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(43, 45, 32, 0.05);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+#book .direct-qr-frame:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 16px 35px rgba(43, 45, 32, 0.10);
+}
+
+#book .direct-qr-frame img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+
+  object-fit: contain;
+  border-radius: 0;
+}
+
+#book .direct-qr-caption {
+  margin: 0;
+
+  color: #103d32;
+
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* OTHER BOOKING PLATFORMS */
+
+#book .booking-platform-heading {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  margin: 0 0 30px;
+}
+
+#book .booking-platform-heading span {
+  color: #806036;
+
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  line-height: 1.8;
+}
+
+#book .booking-platform-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e3d6c4;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+#book .direct-booking-card a:focus-visible {
+  outline: 3px solid #94632d;
+  outline-offset: 6px;
+}
+
+/* ==========================================
+   TABLET
+   ========================================== */
+
+@media (max-width: 1000px) {
+
+  #book .direct-booking-card {
+    grid-template-columns: minmax(0, 1fr) 200px;
+    gap: 35px;
+    padding: 40px;
+  }
+
+  #book .direct-booking-actions {
+    gap: 22px;
+  }
+
+  #book .direct-booking-btn {
+    padding: 16px 24px;
+    gap: 20px;
+  }
+
+  #book .direct-qr-frame {
+    padding: 18px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media (max-width: 760px) {
+
+  #book {
+    scroll-margin-top: 90px;
+  }
+
+  #book .direct-booking-card {
+    grid-template-columns: 1fr;
+    gap: 38px;
+
+    padding: 32px 24px;
+
+    margin-top: 35px;
+    margin-bottom: 55px;
+
+    border-radius: 18px;
+  }
+
+  #book .direct-booking-label {
+    font-size: 10px;
+    letter-spacing: 2.3px;
+    margin-bottom: 18px;
+  }
+
+  #book .direct-booking-content h3 {
+    font-size: clamp(32px, 8vw, 43px);
+    letter-spacing: -1px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+  }
+
+  #book .direct-booking-description {
+    font-size: 15px;
+    line-height: 1.75;
+    margin-bottom: 25px;
+  }
+
+  #book .direct-booking-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  #book .direct-booking-btn {
+    width: 100%;
+    min-height: 55px;
+    justify-content: space-between;
+    padding: 16px 22px;
+  }
+
+  #book .direct-message-btn {
+    font-size: 15px;
+  }
+
+  #book .direct-booking-qr {
+    border-top: 1px solid #dfd3c2;
+    padding-top: 32px;
+    gap: 14px;
+  }
+
+  #book .direct-qr-frame {
+    max-width: 195px;
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  #book .direct-qr-caption {
+    font-size: 14px;
+  }
+
+  #book .booking-platform-heading {
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  #book .booking-platform-heading span {
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    line-height: 1.7;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #book .direct-booking-card a {
+    transition: none;
+    transform: none;
+  }
+
+}
