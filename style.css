@@ -382,3 +382,85 @@
   }
 
 }
+/* ===== Booking section + direct QR card ===== */
+.book-grid{
+  display:grid;
+  grid-template-columns:1.5fr 1fr;
+  gap:56px;
+  align-items:start;
+  margin-top:48px;
+}
+.book-grid .platforms{ margin-top:0; }
+.book-note{
+  margin-top:20px;
+  font-size:14px;
+  opacity:.7;
+}
+
+.direct-card{
+  background:#1f3d2b;          /* dark green, same as your headings */
+  color:#fdfbf5;
+  padding:40px 32px;
+  text-align:center;
+  border-radius:6px;
+  box-shadow:0 18px 40px rgba(31,61,43,.18);
+}
+.direct-badge{
+  display:inline-block;
+  font-size:11px;
+  letter-spacing:.2em;
+  color:#d4b47a;                /* gold accent, like your arrows */
+  border:1px solid rgba(212,180,122,.5);
+  padding:6px 14px;
+  border-radius:999px;
+}
+.direct-card h3{
+  font-family:"Playfair Display", Georgia, serif;
+  font-size:32px;
+  line-height:1.15;
+  margin:18px 0 22px;
+  color:#fdfbf5;
+}
+.qr-box{
+  display:inline-block;
+  background:#fff;
+  padding:14px;
+  border-radius:6px;
+  transition:transform .2s ease;
+}
+.qr-box:hover{ transform:scale(1.03); }
+.qr-box img{
+  display:block;
+  width:180px;
+  height:180px;
+  object-fit:contain;
+}
+.direct-text{
+  margin:20px 0 24px;
+  font-size:16px;
+  line-height:1.5;
+}
+.direct-btn{
+  display:inline-block;
+  padding:12px 22px;
+  border:1px solid #d4b47a;
+  color:#d4b47a;
+  text-decoration:none;
+  font-weight:600;
+  font-size:14px;
+  border-radius:4px;
+  transition:all .2s ease;
+}
+.direct-btn:hover{
+  background:#d4b47a;
+  color:#1f3d2b;
+}
+
+/* Phones & tablets: stack them */
+@media (max-width:900px){
+  .book-grid{
+    grid-template-columns:1fr;
+    gap:36px;
+  }
+  .direct-card h3{ font-size:26px; }
+}
